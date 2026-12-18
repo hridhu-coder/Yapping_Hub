@@ -1,3 +1,3 @@
 // Paste your Supabase Project URL and publishable (anon) key here.
 // Never put your database password or service_role secret key here.
-window.YAPPING_CONFIG={url:"PASTE_SUPABASE_PROJECT_URL_HERE",key:"PASTE_SUPABASE_PUBLISHABLE_KEY_HERE"};
+window.YAPPING_CONFIG={url:"https://lpaogjvbxajlloxwcija.supabase.co",key:"sb_publishable_ZSB7-emUBCIYl2uLDVcjWA_6IeEw5eo"};
